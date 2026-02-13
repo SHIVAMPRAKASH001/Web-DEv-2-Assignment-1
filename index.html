@@ -1,51 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart Event DashBoard</title>
+    <title>Smart Event Dashboard</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
-
 <body>
-    <h1>🎯 Smart Event Dashboard</h1>
-    <div id="hero">
-        <div class="add-event-section">
-            <form id="event-form">
-                <h2>Add New Event</h2>
-                <label for="title">Enter Title:</label>
-                <input type="text" name="title" id="title">
-                <label for="date">Enter Date:</label>
-                <input type="date" name="date" id="date">
-                <label for="category">Enter Category:</label>
-                <select name="category" id="category">
+
+    <h1 class="title"> Smart Event Dashboard</h1>
+
+    <div class="container">
+
+        <!-- Left Form -->
+        <div class="card form-card">
+            <h2>Add New Event</h2>
+
+            <form id="eventForm">
+                <label>Event Title:</label>
+                <input type="text" id="title" required>
+
+                <label>Event Date:</label>
+                <input type="date" id="date" required>
+
+                <label>Category:</label>
+                <select id="category">
                     <option value="Conference">Conference</option>
-                    <option value="Social">Workshop</option>
-                    <option value="Bootcamp">Meetup</option>
-                    <option value="Workshop">Webinar</option>
-                    <option value="Others">Others</option>
+                    <option value="Social">Social</option>
+                    <option value="Workshop">Workshop</option>
+                    <option value="Tech event">Tech Event</option>
+                    <option value="Meetup">Meetup</option>
                 </select>
-                <label for="Description">Description: </label>
-                <textarea name="Description" id="Description" rows="4"></textarea>
-                <button type="submit" id="submit-btn">Add Event</button>
+
+                <label>Description:</label>
+                <textarea id="description"></textarea>
+
+                <button type="submit">Add Event</button>
             </form>
         </div>
-        <div class="show-event-section">
+
+        <!-- Right Event List -->
+        <div class="card">
             <h2>My Events</h2>
-            <div class="grid-card" id="grid-card">
-                <div class="card">
-                    <button class="cancel-btn" id="-1">&#x274C;</button>
-                    <h4>idea</h4>
-                    <p class="date">&#128197; 08-90-2003</p>
-                    <br>
-                    <label>Social</label>
-                    <p class="des">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum, vitae?</p>
-                </div>
+
+            <div class="btn-group">
+                <button id="clearAll">Clear All Events</button>
+                <button id="addSample">Add Sample Events</button>
             </div>
+
+            <div id="eventList"></div>
         </div>
     </div>
-</body>
+    <br></br>
+    <!-- DOM Demo Section -->
+    <div class="card dom-demo">
+        <h2>DOM Manipulation Demo</h2>
 
+        <div id="demoText">
+            <strong>Bold Text</strong> with spaces
+        </div>
+
+        <button id="innerTextBtn">Show innerText</button>
+        <button id="innerHTMLBtn">Show innerHTML</button>
+        <button id="textContentBtn">Show textContent</button>
+
+        <p id="output"></p>
+    </div>
+
+<script src="script.js"></script>
+</body>
 </html>

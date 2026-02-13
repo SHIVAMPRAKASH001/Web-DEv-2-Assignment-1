@@ -2,12 +2,12 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 20px;
-    background-color: aquamarine;
+    background-color: blue;
 }
 
 .title {
     text-align: center;
-    color: white;
+    color: red;
 }
 
 .container {
@@ -17,7 +17,7 @@ body {
 }
 
 .card {
-    background: white;
+    background: antiquewhite;
     padding: 20px;
     border-radius: 10px;
     flex: 1;
@@ -26,6 +26,7 @@ body {
 
 .form-card {
     max-width: 350px;
+    background-color: antiquewhite;
 }
 
 form {
@@ -36,6 +37,8 @@ form {
 input, select, textarea {
     margin-bottom: 10px;
     padding: 8px;
+    color:black;
+    font-weight: bold;
 }
 
 button {
@@ -44,7 +47,7 @@ button {
     cursor: pointer;
     border-radius: 5px;
     background: black;
-    color: white;
+    color: pink;
 }
 
 button:hover {
@@ -68,4 +71,8 @@ button:hover {
     border-radius: 50%;
     padding: 3px 8px;
     cursor: pointer;
+}
+
+div{
+    color: red;
 }
